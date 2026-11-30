@@ -9,7 +9,7 @@ SeEd(日本語、日本時間、スマホで斜め読み)の学校の学習支�
 ## 運用の事実
 - リポジトリ: https://github.com/SSSSeEd/Education-tracer (`main` はまだ無い。作業ブランチは **`claude/project-thread-jlp8zi`**(第3回まで)。第4回は **`claude/project-thread-m6kozb`** に積んだ(jlp8zi の続き)。第5回は **`claude/project-thread-dqpc89`**(m6kozb の続き)。SeEd はマージ方式にすると決めたので、このブランチから main への PR を出してある。次の担当はこの最新ブランチから続け、Pages の公開ブランチ設定は SeEd に確認する。PR は未作成)
 - 公開: GitHub Pages「Deploy from a branch」= 上のブランチ / `(root)`。**push するたびに1〜2分で反映**。URL は `https://sssseed.github.io/Education-tracer/`(SeEd が設定済み・表示確認済み)。マージは区切りのときだけで足りる(SeEd は毎回のマージを面倒に感じる)。PR を出すときは、指示文の帰属ブロックと assignee/reviewer の手順に従う。
-- 資料の置き場所(SeEd が置く): `C:\Users\eyedr\Documents\Vault\Knowledge\education-tracer-materials\<科目名>\`(Vault が接続されているとき)。今回の情報数学は添付で受け取った。
+- 資料の置き場所(SeEd が置く): `<Vaultフォルダ>\Knowledge\education-tracer-materials\<科目名>\`(Vault が接続されているとき)。今回の情報数学は添付で受け取った。
 - 検証: `node tools/check.js`(OK になること)と `node tools/test.js`(19件)。UI は `python3 -m http.server 8765` と Playwright で、幅390pxのライト/ダーク両方、全ルートで「コンソールエラーなし・横はみ出しなし」を確認してから push。
 - このサンドボックスでは `python3 - <<EOF` でファイルを書き換えようとした際に、安全確認で止められたことがある。ファイル編集は Edit/Write ツールを使う。
 - github.io へは、この環境から curl が通らない(403)。公開確認は SeEd に頼む。
